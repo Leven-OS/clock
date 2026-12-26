@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Clock
+Name[cs]=Hodiny
+Comment=Alarms, timer and stopwatch
+Comment[cs]=Budíky, minutka a stopky
+Keywords=alarm;timer;stopwatch;
+Keywords[cs]=budík;minutka;stopky;buzení;
+Icon=org.gnome.clocks
+Exec=leven-clock
+Categories=Qt;Utility;Clock;
+StartupNotify=true
