@@ -18,6 +18,15 @@ Translations are in `translations/` folders; texts in code are English.
 ## Depends on
 [design](https://github.com/Leven-OS/design) (elements and colours), [platform](https://github.com/Leven-OS/platform) (`services`).
 
+## Install
+Ubuntu 26.04. Download `leven-clock` from [Releases](https://github.com/Leven-OS/clock/releases) and `leven-design` from [design](https://github.com/Leven-OS/design/releases), then:
+
+```bash
+sudo apt install ./leven-design_*.deb ./leven-clock_*.deb
+```
+
+Flatpak: no: alarms are rung by Leven Desktop, which cannot see the data of a sandboxed app.
+
 ## Build and test
 Ubuntu 26.04 with Qt 6 and KF6.
 
