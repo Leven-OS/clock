@@ -2,6 +2,8 @@
 
 Alarms, timer and stopwatch. Part of [Leven OS](https://github.com/Leven-OS).
 
+![Clock](docs/screenshot.png)
+
 ## What it does
 - One-time and repeating alarms with snooze
 - Timer and stopwatch
